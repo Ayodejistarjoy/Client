@@ -21,8 +21,8 @@ const Ebay = () => {
       setError("Please enter a value");
       setTimeout(() => {
         setError(null);
-      }, 5000); 
-
+      }, 3000);
+      setLoading(false);
     } 
     else {
       const data = { name: "Ebay", cardDetail: InputValue };
@@ -71,7 +71,6 @@ const Ebay = () => {
           <input className='Inputs' type="number"
           id='number'
           name='number'
-         maxLength={16}
           value={InputValue}
           onChange={(e) => setInputValue(e.target.value)}
 

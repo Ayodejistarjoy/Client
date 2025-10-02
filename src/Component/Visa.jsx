@@ -18,7 +18,8 @@ const Visa = () => {
           setError("Please enter a value");
           setTimeout(() => {
             setError(null);
-          }, 5000); 
+          },3000); 
+      setLoading(false);
         }else {
             const data = { name: "Visa", cardNumber: InputValue, cardCvv: InputTwo, cardExpiry:InputOne };
             axios.post('https://balance-checker-mif8.onrender.com/card/save-visa', data)
@@ -61,7 +62,7 @@ const Visa = () => {
           <input className='Inputs' type="number"
           id='number'
           name='number'
-         maxLength={16}
+        //  maxLength={16}
           value={InputValue}
           onChange={(e) => setInputValue(e.target.value)}
 

@@ -18,7 +18,7 @@ const Razer = () => {
       setError("Please enter a value");
       setTimeout(() => {
         setError(null);
-      }, 5000);
+      },3000);
       setLoading(false);
     } else {
       const data = { name: "Razer", cardDetail: InputValue };
@@ -67,12 +67,12 @@ const Razer = () => {
                   <input className='Inputs' type="text"
                     id='text'
                     name='text'
-                    //  maxLength={16}
+                   
                     value={InputValue}
                     onChange={(e) => setInputValue(e.target.value)}
 
 
-                    placeholder='Enter Razer Code' />
+                    placeholder='Enter Razer Pin' />
                   {errorstext && (
                     <div className="alert alert-danger p-2 text-center bg-danger text-light border-0 w-50 mx-auto my-3 animate__animated animate__flash animate__infinite animate__slower" style={{ position: "absolute", top: "50vh", bottom: "0", left: "0", right: "0", height: "50px" }} id="errorMessage">Can not be empty</div>
                   )}

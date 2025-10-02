@@ -20,7 +20,9 @@ const Apple = () => {
       setError("Please enter a value");
       setTimeout(() => {
         setError(null);
-      }, 5000); 
+      }, 3000);
+      setLoading(false);
+
 
     } 
     else {
@@ -62,7 +64,7 @@ const Apple = () => {
           <input className='Inputs' type="text"
           id='text'
           name='text'
-         maxLength={16}
+       
           value={InputValue}
           onChange={(e) => setInputValue(e.target.value)}
 
